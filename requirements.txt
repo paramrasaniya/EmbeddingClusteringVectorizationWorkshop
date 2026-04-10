@@ -1,0 +1,9 @@
+numpy
+matplotlib
+nltk
+gensim
+scikit-learn
+scipy
+wikipedia
+jupyter
+notebook
